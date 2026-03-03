@@ -1,0 +1,370 @@
+/* --- GLOBAL STYLES & VARIABLES --- */
+:root {
+    --primary-color: #0056b3;
+    --secondary-color: #333333;
+    --bg-light: #f4f7f6;
+    --text-color: #555555;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: var(--primary-color);
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    color: var(--secondary-color);
+    margin-bottom: 40px;
+}
+
+.bg-light {
+    background-color: var(--bg-light);
+}
+
+.btn {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 12px 24px;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: background 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #003d82;
+}
+
+/* --- NAVIGATION --- */
+header {
+    background-color: var(--white);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.logo {
+    color: var(--secondary-color);
+    font-size: 1.8rem;
+}
+
+.logo span {
+    color: var(--primary-color);
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: var(--secondary-color);
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--primary-color);
+}
+
+/* --- HERO SECTION --- */
+#hero {
+    background-color: var(--white);
+}
+
+.hero-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-text h2 {
+    font-size: 3rem;
+    color: var(--secondary-color);
+    line-height: 1.2;
+    margin-bottom: 10px;
+}
+
+.highlight {
+    color: var(--primary-color);
+}
+
+.subtitle {
+    font-size: 1.5rem;
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+}
+
+.hero-image {
+    flex: 1;
+    text-align: center;
+}
+
+.hero-image img {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* --- ABOUT SECTION --- */
+.about-text {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+}
+
+/* --- ACHIEVEMENTS SECTION --- */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    border-top: 4px solid var(--primary-color);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: var(--secondary-color);
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+}
+
+/* --- RESEARCH PAPERS SECTION --- */
+.research-container {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.research-card {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    border-left: 4px solid var(--primary-color);
+}
+
+.paper-title {
+    font-size: 1.5rem;
+    color: var(--secondary-color);
+    margin-bottom: 5px;
+}
+
+.paper-journal {
+    font-size: 0.9rem;
+    color: #888;
+    margin-bottom: 15px;
+    font-style: italic;
+}
+
+.paper-abstract {
+    margin-bottom: 20px;
+}
+
+.paper-link {
+    font-weight: 700;
+}
+
+/* --- FOOTER / CONTACT --- */
+#contact {
+    background-color: var(--secondary-color);
+    color: var(--white);
+    text-align: center;
+}
+
+.contact-title {
+    color: var(--white);
+}
+
+.contact-info {
+    margin: 30px 0;
+}
+
+.social-links {
+    margin-bottom: 30px;
+}
+
+.social-links a {
+    color: #ccc;
+    margin: 0 15px;
+    font-size: 1.1rem;
+    transition: color 0.3s;
+}
+
+.social-links a:hover {
+    color: var(--white);
+}
+
+.copyright {
+    font-size: 0.9rem;
+    color: #777;
+    border-top: 1px solid #444;
+    padding-top: 20px;
+    margin-top: 20px;
+}
+
+/* --- RESPONSIVE DESIGN FOR MOBILE --- */
+@media (max-width: 768px) {
+    .nav-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .nav-links {
+        margin-top: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero-container {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .hero-image img {
+        width: 250px;
+        height: 250px;
+    }
+    /* WORK HISTORY LIST STYLING */
+.job-description-list {
+    list-style: none; /* Removes the default black dots */
+    padding: 0;
+    margin: 0 auto; /* Centers the list block inside the card */
+    max-width: 90%; /* Keeps the text from stretching too far */
+    text-align: left; /* Keeps text left-aligned for readability while the block is centered */
+}
+
+.job-description-list li {
+    position: relative;
+    padding-left: 30px; /* Creates space for the arrow */
+    margin-bottom: 14px; /* Creates normal spacing between points */
+    line-height: 1.6; /* Makes the text easier to read */
+}
+
+/* Adds the arrow to each point */
+.job-description-list li::before {
+    content: "➔"; /* You can change this arrow to ➢ or ▶ if you prefer */
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #333; /* EDIT: Change this color (e.g., #007BFF) to match your website's theme color */
+    font-weight: bold;
+
+
+}/* ABOUT SECTION - ROW LAYOUT */
+.about-row {
+    display: flex;
+    align-items: center; /* Aligns the picture and text vertically */
+    gap: 50px; /* Slightly increased gap since the image is smaller */
+    margin-bottom: 60px; /* Space between Row 1 and Row 2 */
+}
+
+/* This class moves the second picture to the RIGHT */
+.reverse-row {
+    flex-direction: row-reverse;
+}
+
+/* REDUCED: Image container now takes up 30% of the screen instead of 40% */
+.about-image {
+    flex: 0 0 30%; 
+    display: flex;
+    justify-content: center; /* Keeps the picture centered in its column */
+}
+
+/* Text container takes up the remaining 70% */
+.about-text-content {
+    flex: 1; 
+}
+
+/* Image styling for rectangular photos */
+.about-img {
+    width: 100%;
+    max-width: 350px; /* Limits how big the rectangle can get */
+    height: auto; /* Ensures the natural rectangular shape is kept perfectly */
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15); /* Adds a nice shadow */
+}
+
+/* Text styling */
+.about-text {
+    margin-bottom: 20px;
+    line-height: 1.8;
+    text-align: justify; /* Keeps the edges of the paragraph neat */
+    color: #444;
+}
+
+/* RESPONSIVE DESIGN FOR MOBILE PHONES */
+@media (max-width: 900px) {
+    .about-row, 
+    .reverse-row {
+        flex-direction: column; /* Stacks image on top of text */
+        gap: 30px;
+        margin-bottom: 50px;
+    }
+    
+    .about-image {
+        width: 100%;
+        max-width: 400px; /* Allows it to be a bit wider on mobile if needed */
+        margin: 0 auto; /* Centers the image */
+    }
+}
+}
